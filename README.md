@@ -112,3 +112,10 @@ This returns students added or removed on the portal, changed access codes and p
 - Vivek Sahu's Sem 4 concession reason.
 - 2401010009 and 2401010016 are on the ERP list but not on the portal.
 - Sem 6–8: internship and hostel changes so far apply to Sem 5 only.
+
+---
+
+## Changes after 25 Nov 2026
+
+- **build16.js, build17.js** (deployed 13 Dec 2026 from another session; their source is on Vercel, not yet in this repository): Sem 5 policy (non-internship academic fee Rs 40,000; internship hostel Rs 73,900) and Sem 5 mandate over 4 months (December to March).
+- **build18.js** (20 Dec 2026): carried-forward amounts move semester by semester. Sem 1's 25% balance is added to Sem 5, Sem 2's to Sem 6, Sem 3's to Sem 7, Sem 4's to Sem 8. Hostel balance already recovered or waived is taken off the earliest semesters first, so it is never charged twice.
